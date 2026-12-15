@@ -42,19 +42,19 @@ A Python-based network monitoring and traffic analysis tool that captures live n
 ### 1️⃣ Dashboard
 Live traffic graph, protocol distribution, and real-time packet counters.
 <p align="center">
-  <img src="screenshots/streamlit-dashboard.jpeg" alt="Dashboard" width="90%">
+  <img src="screenshots/dashboard.jpeg" alt="Dashboard" width="90%">
 </p>
 
 ### 2️⃣ Captured Packets
 Browse, select, and export captured packets (CSV / PCAP).
 <p align="center">
-  <img src="screenshots/captured-packets.jpeg" alt="Captured Packets" width="90%">
+  <img src="screenshots/captured_packets.jpeg" alt="Captured Packets" width="90%">
 </p>
 
 ### 3️⃣ Packet Details & Network Analysis
 Source/destination host info, DNS, organization, ISP, and Ethernet / protocol layers.
 <p align="center">
-  <img src="screenshots/packet-details.jpeg" alt="Packet Details" width="90%">
+  <img src="screenshots/packet_details.jpeg" alt="Packet Details" width="90%">
 </p>
 
 ---
