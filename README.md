@@ -48,7 +48,7 @@ Live traffic graph, protocol distribution, and real-time packet counters.
 ### 2️⃣ Captured Packets
 Browse, select, and export captured packets (CSV / PCAP).
 <p align="center">
-  <img src="screenshots/captured_packets.jpeg" alt="Captured Packets" width="90%">
+  <img src="screenshots/capture_packets.jpeg" alt="Captured Packets" width="90%">
 </p>
 
 ### 3️⃣ Packet Details & Network Analysis
