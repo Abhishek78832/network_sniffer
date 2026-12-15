@@ -39,19 +39,22 @@ A Python-based network monitoring and traffic analysis tool that captures live n
 
 ## 🖥️ Dashboard Preview
 
-### 1️⃣ GUI Dashboard
+### 1️⃣ Dashboard
+Live traffic graph, protocol distribution, and real-time packet counters.
 <p align="center">
-  <img src="screenshots/gui-dashboard.png" alt="GUI Dashboard" width="90%">
+  <img src="screenshots/streamlit-dashboard.jpeg" alt="Dashboard" width="90%">
 </p>
 
-### 2️⃣ Streamlit Dashboard
+### 2️⃣ Captured Packets
+Browse, select, and export captured packets (CSV / PCAP).
 <p align="center">
-  <img src="screenshots/streamlit-dashboard.png" alt="Streamlit Dashboard" width="90%">
+  <img src="screenshots/captured-packets.jpeg" alt="Captured Packets" width="90%">
 </p>
 
-### 3️⃣ Network Traffic Analysis
+### 3️⃣ Packet Details & Network Analysis
+Source/destination host info, DNS, organization, ISP, and Ethernet / protocol layers.
 <p align="center">
-  <img src="screenshots/network-analysis.png" alt="Network Traffic Analysis" width="90%">
+  <img src="screenshots/packet-details.jpeg" alt="Packet Details" width="90%">
 </p>
 
 ---
@@ -81,9 +84,9 @@ network_sniffer/
 ├── README.md
 ├── .gitignore
 └── screenshots/
-    ├── gui-dashboard.png
-    ├── streamlit-dashboard.png
-    └── network-analysis.png
+    ├── streamlit-dashboard.jpeg
+    ├── captured-packets.jpeg
+    └── packet-details.jpeg
 ```
 
 ---
